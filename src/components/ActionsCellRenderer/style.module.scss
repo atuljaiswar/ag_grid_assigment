@@ -1,0 +1,25 @@
+.actions {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+  height: 100%;
+  justify-content: center;
+}
+
+.editButton, .deleteButton {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0.2rem 0.3rem;
+  border-radius: 4px;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
+

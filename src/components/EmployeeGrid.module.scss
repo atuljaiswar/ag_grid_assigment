@@ -1,0 +1,71 @@
+.gridWrapper {
+  width: 100%;
+  height: 70vh;
+
+  // Mobile-responsive pagination fixes
+  :global {
+    .ag-paging-panel {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.5rem !important;
+      min-height: auto;
+      
+      @media screen and (max-width: 768px) {
+        gap: 0.25rem;
+        padding: 0.25rem !important;
+        min-height: 60px;
+        
+        // Hide the page size selector on very small screens
+        .ag-paging-page-size {
+          display: none;
+        }
+        
+        // Make "to" text more compact
+        .ag-paging-row-summary-panel {
+          font-size: 0.85rem;
+          white-space: nowrap;
+          order: -1;
+          width: 100%;
+          text-align: center;
+          margin-bottom: 0.25rem;
+        }
+        
+        // Center pagination controls
+        .ag-paging-button-wrapper {
+          display: flex;
+          justify-content: center;
+          gap: 0.25rem;
+          
+          button {
+            min-width: 32px;
+            padding: 0.25rem 0.5rem;
+          }
+        }
+        
+        // Make page summary more compact
+        .ag-paging-description {
+          font-size: 0.85rem;
+        }
+      }
+      
+      @media screen and (max-width: 480px) {
+        // On very small screens, hide first/last buttons
+        .ag-paging-button:first-child,
+        .ag-paging-button:last-child {
+          display: none;
+        }
+        
+        .ag-paging-description {
+          font-size: 0.8rem;
+        }
+        
+        .ag-paging-row-summary-panel {
+          font-size: 0.8rem;
+        }
+      }
+    }
+  }
+}
+
