@@ -1,0 +1,98 @@
+.gridToolbarContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 12px;
+
+  .gridToolWrapper {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+
+    .gridToolButton {
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid #2563eb;
+      background: #2563eb;
+      color: white;
+      font-size: 12px;
+      line-height: 1.2;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      &:hover {
+        background: #1d4ed8;
+        border-color: #1d4ed8;
+      }
+
+      @media (min-width: 540px) {
+        font-size: 14px;
+      }
+    }
+    
+
+    .gridToolSelect {
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid #9ca3af;
+    }
+  }
+
+  .searchDensityWrapper {
+    width: 100%;
+    display: flex;
+    gap: 12px;
+    .searchInput {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex: 1;
+
+      input {
+        padding: 8px 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        width: 100%;
+      }
+    }
+
+    .densitySelector {
+      flex: 1;
+      select {
+        padding: 8px 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        width: 100%;
+      }
+    }
+  }
+
+  @media (min-width: 769px) {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    .searchDensityWrapper {
+      width: auto;
+      .searchInput {
+        min-width: 240px;
+
+        input {
+          padding: 8px 10px;
+          border-radius: 6px;
+          border: 1px solid #ccc;
+        }
+      }
+
+      .densitySelector {
+        select {
+          padding: 8px 10px;
+          border-radius: 6px;
+          border: 1px solid #ccc;
+        }
+      }
+    }
+  }
+}
